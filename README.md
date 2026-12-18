@@ -2,11 +2,6 @@
 
 Multi-class (Healthy / Prediabetic / Diabetic) diabetes risk prediction on the **CDC BRFSS 2015** survey data, with leakage-free oversampling, seven models (five classical, two tabular transformers), SHAP explanations, and a Streamlit dashboard that turns the model output into a 0–100 risk index.
 
-Summer Internship in Data Analytics and Intelligence · Department of Information Technology, JSS Academy of Technical Education, Noida · **Group 6**
-
-| Authors | Guides |
-|---|---|
-| Anushka Gupta, Tanushi Taparia, Yati Rastogi | Dr. Sukhendra Singh, Dr. Prachi Chhabra |
 
 > **Disclaimer.** This is an academic project. The risk index is a model-derived score for awareness and preliminary triage. It is **not** a clinically validated score and **not** a diagnostic tool. Always consult a clinician.
 
